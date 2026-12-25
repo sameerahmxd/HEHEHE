@@ -2,7 +2,7 @@
 
 [Home](../../README.md) / [Programming](../README.md) / Python
 
-Harvard CS50P · 10 lectures + final project
+Harvard CS50P · 10 lectures + OOP practice + capstone
 
 <details>
 <summary><strong>Week 0 — Functions &amp; Variables</strong></summary>
@@ -205,16 +205,24 @@ Harvard CS50P · 10 lectures + final project
 </details>
 
 <details>
-<summary><strong>Final Project</strong></summary>
+<summary><strong>Post-CS50P — OOP Practice</strong></summary>
 
-[Independent final project brief](final-project.md)
+[OOP revision and independent exercises](oop-practice.md)
+
+- [ ] OOP revision completed
+- [ ] Independent exercises completed
+
+</details>
+
+<details>
+<summary><strong>Final Project — Personal Learning Management System</strong></summary>
+
+[Capstone requirements, curriculum coverage and independent learning rules](final-project.md)
 
 - [ ] Project completed
 
 </details>
 
-## Attribution
-
-Course videos and slides: Harvard University, CS50P (CC BY-NC-SA 4.0). Study notes, exercises and project brief in this repository are independently written supplements, not official Harvard assignments. Official course enrollment, graded submissions and certification are separate.
+*Course videos and slides: Harvard CS50P — CC BY-NC-SA 4.0. Notes and exercises are independent supplements.*
 
 [Back to roadmap](../../README.md)
