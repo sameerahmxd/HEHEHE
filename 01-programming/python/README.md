@@ -2,7 +2,7 @@
 
 [Home](../../README.md) / [Programming](../README.md) / Python
 
-[Official course](https://cs50.harvard.edu/python/) · 10 lectures + final project
+Harvard CS50P · 10 lectures + final project
 
 <details>
 <summary><strong>Week 0 — Functions &amp; Variables</strong></summary>
@@ -17,7 +17,7 @@
 
 ### Practice
 
-[Official notes](https://cs50.harvard.edu/python/notes/0/) · [Problem Set 0](https://cs50.harvard.edu/python/psets/0/)
+[Study notes](week-0/notes.md) · [Practice exercises](week-0/practice.md)
 
 - [ ] Lecture completed
 - [ ] Practice completed
@@ -37,7 +37,7 @@
 
 ### Practice
 
-[Official notes](https://cs50.harvard.edu/python/notes/1/) · [Problem Set 1](https://cs50.harvard.edu/python/psets/1/)
+[Study notes](week-1/notes.md) · [Practice exercises](week-1/practice.md)
 
 - [ ] Lecture completed
 - [ ] Practice completed
@@ -57,7 +57,7 @@
 
 ### Practice
 
-[Official notes](https://cs50.harvard.edu/python/notes/2/) · [Problem Set 2](https://cs50.harvard.edu/python/psets/2/)
+[Study notes](week-2/notes.md) · [Practice exercises](week-2/practice.md)
 
 - [ ] Lecture completed
 - [ ] Practice completed
@@ -77,7 +77,7 @@
 
 ### Practice
 
-[Official notes](https://cs50.harvard.edu/python/notes/3/) · [Problem Set 3](https://cs50.harvard.edu/python/psets/3/)
+[Study notes](week-3/notes.md) · [Practice exercises](week-3/practice.md)
 
 - [ ] Lecture completed
 - [ ] Practice completed
@@ -97,7 +97,7 @@
 
 ### Practice
 
-[Official notes](https://cs50.harvard.edu/python/notes/4/) · [Problem Set 4](https://cs50.harvard.edu/python/psets/4/)
+[Study notes](week-4/notes.md) · [Practice exercises](week-4/practice.md)
 
 - [ ] Lecture completed
 - [ ] Practice completed
@@ -117,7 +117,7 @@
 
 ### Practice
 
-[Official notes](https://cs50.harvard.edu/python/notes/5/) · [Problem Set 5](https://cs50.harvard.edu/python/psets/5/)
+[Study notes](week-5/notes.md) · [Practice exercises](week-5/practice.md)
 
 - [ ] Lecture completed
 - [ ] Practice completed
@@ -137,7 +137,7 @@
 
 ### Practice
 
-[Official notes](https://cs50.harvard.edu/python/notes/6/) · [Problem Set 6](https://cs50.harvard.edu/python/psets/6/)
+[Study notes](week-6/notes.md) · [Practice exercises](week-6/practice.md)
 
 - [ ] Lecture completed
 - [ ] Practice completed
@@ -157,7 +157,7 @@
 
 ### Practice
 
-[Official notes](https://cs50.harvard.edu/python/notes/7/) · [Problem Set 7](https://cs50.harvard.edu/python/psets/7/)
+[Study notes](week-7/notes.md) · [Practice exercises](week-7/practice.md)
 
 - [ ] Lecture completed
 - [ ] Practice completed
@@ -177,7 +177,7 @@
 
 ### Practice
 
-[Official notes](https://cs50.harvard.edu/python/notes/8/) · [Problem Set 8](https://cs50.harvard.edu/python/psets/8/)
+[Study notes](week-8/notes.md) · [Practice exercises](week-8/practice.md)
 
 - [ ] Lecture completed
 - [ ] Practice completed
@@ -197,7 +197,7 @@
 
 ### Practice
 
-[Official notes](https://cs50.harvard.edu/python/notes/9/) · [Final project](https://cs50.harvard.edu/python/project/)
+[Study notes](week-9/notes.md) · [Practice exercises](week-9/practice.md)
 
 - [ ] Lecture completed
 - [ ] Practice completed
@@ -207,7 +207,7 @@
 <details>
 <summary><strong>Final Project</strong></summary>
 
-[Project requirements](https://cs50.harvard.edu/python/project/)
+[Independent final project brief](final-project.md)
 
 - [ ] Project completed
 
@@ -215,6 +215,6 @@
 
 ## Attribution
 
-Course materials: Harvard University, CS50P, [CC BY-NC-SA 4.0](https://cs50.harvard.edu/python/license/). Follow the [academic honesty policy](https://cs50.harvard.edu/python/honesty/).
+Course videos and slides: Harvard University, CS50P (CC BY-NC-SA 4.0). Study notes, exercises and project brief in this repository are independently written supplements, not official Harvard assignments. Official course enrollment, graded submissions and certification are separate.
 
 [Back to roadmap](../../README.md)
