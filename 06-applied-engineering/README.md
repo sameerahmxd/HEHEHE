@@ -1,5 +1,13 @@
 # Applied Engineering
 
-[Home](../README.md)
+[Home](../README.md) / Applied Engineering
 
-Curriculum pending research.
+Integration · Projects
+
+## Learning modules
+
+Curriculum pending research. No courses have been finalized.
+
+---
+
+[Previous: Artificial Intelligence](../05-artificial-intelligence/README.md) · [Home](../README.md)

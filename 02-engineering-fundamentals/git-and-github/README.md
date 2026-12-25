@@ -2,7 +2,16 @@
 
 [Home](../../README.md) / [Engineering Fundamentals](../README.md)
 
-A separate, practical version control module after Python. No prior Git knowledge assumed.
+**Beginner** · Video course + interactive exercises + practical assessment
+
+**Objective:** Manage version history and collaborate safely using Git and GitHub.
+
+**Prerequisite:** [Python capstone](../../01-programming/python/final-project.md). No prior Git knowledge assumed.
+
+[Progress](../../PROGRESS.md) · [Learning principles](../../LEARNING-PRINCIPLES.md)
+
+## Curriculum
+
 
 <details>
 <summary><strong>01 — Video course</strong></summary>
@@ -70,4 +79,6 @@ Use AI for explanations or hints only; perform the commands and resolve the prob
 
 Approximately 7.5–9.5 hours, or 4–5 study days at two hours daily. This is an estimate, not a fixed deadline.
 
-[Back to Engineering Fundamentals](../README.md)
+---
+
+[Previous: Python](../../01-programming/python/README.md) · [Home](../../README.md) · [Engineering Fundamentals](../README.md)
