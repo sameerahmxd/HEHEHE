@@ -81,4 +81,4 @@ Approximately 7.5–9.5 hours, or 4–5 study days at two hours daily. This is a
 
 ---
 
-[Previous: Python](../../01-programming/python/README.md) · [Home](../../README.md) · [Engineering Fundamentals](../README.md)
+[Previous: Python](../../01-programming/python/README.md) · [Home](../../README.md) · [Engineering Fundamentals](../README.md) · [Next: Linux](../linux-and-terminal/README.md)
