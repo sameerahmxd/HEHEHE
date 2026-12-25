@@ -7,7 +7,7 @@ Git · Linux · Computer science
 ## Learning modules
 
 - [Git & GitHub](git-and-github/README.md) — course, commands and practical assessment.
-- Linux, Unix & Terminal — resource selection pending.
+- [Linux, Unix & Terminal](linux-and-terminal/README.md) — terminal, Bash and practical project.
 
 ---
 
