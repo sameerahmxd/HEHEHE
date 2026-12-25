@@ -13,7 +13,7 @@
 
 ### PDF
 
-[Official slides — PDF](https://cdn.cs50.net/python/2022/x/lectures/0/lecture0.pdf) (temporary direct link until local copy is imported)
+[Lecture 0 — PDF](https://drive.google.com/file/d/1ObsuAw-VU_a1Se94IpVVGhBXh-UE3JEE/view?usp=drivesdk)
 
 ### Practice
 
@@ -33,7 +33,7 @@
 
 ### PDF
 
-[Official slides — PDF](https://cdn.cs50.net/python/2022/x/lectures/1/lecture1.pdf) (temporary direct link until local copy is imported)
+[Lecture 1 — PDF](https://drive.google.com/file/d/1s6uE4C52loEhtebLEFMfhhBmjXQKoQ83/view?usp=drivesdk)
 
 ### Practice
 
@@ -53,7 +53,7 @@
 
 ### PDF
 
-[Official slides — PDF](https://cdn.cs50.net/python/2022/x/lectures/2/lecture2.pdf) (temporary direct link until local copy is imported)
+[Lecture 2 — PDF](https://drive.google.com/file/d/1r2IR3oF3tveAO2ADkIAZWg6xwCz0_s1l/view?usp=drivesdk)
 
 ### Practice
 
@@ -73,7 +73,7 @@
 
 ### PDF
 
-[Official slides — PDF](https://cdn.cs50.net/python/2022/x/lectures/3/lecture3.pdf) (temporary direct link until local copy is imported)
+[Lecture 3 — PDF](https://drive.google.com/file/d/10HlhxUHDWCZ7URY9cJhzPf65utJOS8LB/view?usp=drivesdk)
 
 ### Practice
 
@@ -93,7 +93,7 @@
 
 ### PDF
 
-[Official slides — PDF](https://cdn.cs50.net/python/2022/x/lectures/4/lecture4.pdf) (temporary direct link until local copy is imported)
+[Lecture 4 — PDF](https://drive.google.com/file/d/1LVrfsNYwrF7lLmBgiyxP0uleYJYfynW0/view?usp=drivesdk)
 
 ### Practice
 
@@ -113,7 +113,7 @@
 
 ### PDF
 
-[Official slides — PDF](https://cdn.cs50.net/python/2022/x/lectures/5/lecture5.pdf) (temporary direct link until local copy is imported)
+[Lecture 5 — PDF](https://drive.google.com/file/d/1fl5zqZLAnbXz_poF2fcBhhwdiQ_sFEC0/view?usp=drivesdk)
 
 ### Practice
 
@@ -133,7 +133,7 @@
 
 ### PDF
 
-[Official slides — PDF](https://cdn.cs50.net/python/2022/x/lectures/6/lecture6.pdf) (temporary direct link until local copy is imported)
+[Lecture 6 — PDF](https://drive.google.com/file/d/1Xvq-WraCyv9dR7IQdPukYTftbHVfhpZv/view?usp=drivesdk)
 
 ### Practice
 
@@ -153,7 +153,7 @@
 
 ### PDF
 
-[Official slides — PDF](https://cdn.cs50.net/python/2022/x/lectures/7/lecture7.pdf) (temporary direct link until local copy is imported)
+[Lecture 7 — PDF](https://drive.google.com/file/d/16cqBltA_SxmpG7USrebLoLNmaLpSHwL9/view?usp=drivesdk)
 
 ### Practice
 
@@ -173,7 +173,7 @@
 
 ### PDF
 
-[Official slides — PDF](https://cdn.cs50.net/python/2022/x/lectures/8/lecture8.pdf) (temporary direct link until local copy is imported)
+[Lecture 8 — PDF](https://drive.google.com/file/d/1ker_4SDFo07Loqa2QrWtS4_1_hohcimD/view?usp=drivesdk)
 
 ### Practice
 
@@ -193,7 +193,7 @@
 
 ### PDF
 
-[Official slides — PDF](https://cdn.cs50.net/python/2022/x/lectures/9/lecture9.pdf) (temporary direct link until local copy is imported)
+[Lecture 9 — PDF](https://drive.google.com/file/d/1CN-fIISio7UtiDQyHB2PH9MmYlzoe42z/view?usp=drivesdk)
 
 ### Practice
 
